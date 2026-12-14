@@ -3,3 +3,8 @@ uvicorn
 sqlalchemy
 pydantic
 python-multipart
+opencv-python
+numpy
+requests
+torch
+ultralytics
